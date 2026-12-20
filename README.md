@@ -1,7 +1,8 @@
 # What the Fridge Grumbles at 2 AM
 
-[![make.fun](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5.svg)](https://make.fun/c/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
-[![rank](https://make.fun/rank/kertsada-cyber-crime/fridge-grumbles-2am-line.svg)](https://make.fun/c/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
+[![make.fun · u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5?utm_source=github&utm_medium=readme&utm_campaign=u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
+[![rank](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5/kertsada-cyber-crime/fridge-grumbles-2am-line/rank.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
+[![reward](https://make.fun/badge/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5/kertsada-cyber-crime/fridge-grumbles-2am-line/reward.svg)](https://make.fun/bounty/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5?utm_source=github&utm_medium=readme&utm_campaign=u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
 
 A single-line complaint from a refrigerator at 2 AM, written for the
 [make.fun](https://make.fun/c/u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5)
